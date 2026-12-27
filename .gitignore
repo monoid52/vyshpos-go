@@ -1,0 +1,10 @@
+/.cocoindex_code/
+/vyshpos
+/vyshpos.exe
+/journal.json
+/results.csv
+/demo.csv
+*.pdf
+*.test
+*.out
+.DS_Store
